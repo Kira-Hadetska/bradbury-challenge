@@ -1,0 +1,863 @@
+{
+  "poems": [
+    {
+      "title": "Олена Синецька. «…І навчу святій пошані Хліба!»",
+      "url": "https://litgazeta.com.ua/poetry/olena-synetska-i-navchu-sviatij-poshani-khliba/",
+      "source": "Українська літературна газета"
+    },
+    {
+      "title": "Наталія Погребняк. «Чом ти, Боже, покарав нас сусідами?»",
+      "url": "https://litgazeta.com.ua/poetry/nataliia-pohrebniak-chom-ty-bozhe-pokarav-nas-susidamy/",
+      "source": "Українська літературна газета"
+    },
+    {
+      "title": "Дзвінка Легіт. «Царице осінь! Твоє мовчання глибоке»",
+      "url": "https://litgazeta.com.ua/poetry/dzvinka-husak-tsarytse-osin-tvoie-movchannia-hlyboke/",
+      "source": "Українська літературна газета"
+    },
+    {
+      "title": "Олена Нікітіна (Ластівка вільного неба). «І полинуть у люди слова…»",
+      "url": "https://litgazeta.com.ua/poetry/olena-nikitina-lastivka-vilnoho-neba-i-polynut-u-liudy-slova/",
+      "source": "Українська літературна газета"
+    },
+    {
+      "title": "Анатолій Сухобрус. «Дощі Господні»",
+      "url": "https://litgazeta.com.ua/poetry/anatolij-sukhobrus-ostannij-lystopadu-peredzvin/",
+      "source": "Українська літературна газета"
+    },
+    {
+      "title": "Наталія Войтович. «Час відлічує дні…»",
+      "url": "https://litgazeta.com.ua/poetry/nataliia-vojtovych-chas-vidlichuie-dni/",
+      "source": "Українська літературна газета"
+    },
+    {
+      "title": "Леонід Лахтюк. «Осене, забери мене у свої сни»",
+      "url": "https://litgazeta.com.ua/poetry/leonid-lakhtiuk-osene-zabery-mene-u-svoi-sny/",
+      "source": "Українська літературна газета"
+    },
+    {
+      "title": "Елгуджа Маргія (Грузія). «Рубаї переможній Україні»",
+      "url": "https://litgazeta.com.ua/poetry/elhudzha-marhiia-hruziia-rubai-peremozhnij-ukraini/",
+      "source": "Українська літературна газета"
+    },
+    {
+      "title": "Лідія Яцкова. «Ронделі осінні»",
+      "url": "https://litgazeta.com.ua/poetry/lidiia-iatskova-rondeli-osinni/",
+      "source": "Українська літературна газета"
+    },
+    {
+      "title": "Леся Пронь. «Рапсодія життя»",
+      "url": "https://litgazeta.com.ua/poetry/113143/",
+      "source": "Українська літературна газета"
+    },
+    {
+      "title": "Артюр Рембо: Вірші",
+      "url": "https://uabook.com.ua/book/artiur-rembo-virshi/",
+      "source": "UABook"
+    },
+    {
+      "title": "Ой ти дівчино з горіха зерня",
+      "url": "https://uabook.com.ua/book/oy-ty-divchyno-z-horikha-zernia/",
+      "source": "UABook"
+    },
+    {
+      "title": "Хайку",
+      "url": "https://uabook.com.ua/book/khayku/",
+      "source": "UABook"
+    },
+    {
+      "title": "Поль Верлен Вірші",
+      "url": "https://uabook.com.ua/book/pol-verlen-virshi/",
+      "source": "UABook"
+    },
+    {
+      "title": "Гімн красі",
+      "url": "https://uabook.com.ua/book/gimn-krasi/",
+      "source": "UABook"
+    },
+    {
+      "title": "Вердикт",
+      "url": "https://uabook.com.ua/book/verdykt/",
+      "source": "UABook"
+    },
+    {
+      "title": "Василеві Симоненкові",
+      "url": "https://uabook.com.ua/book/vasylevi-symonenkovi/",
+      "source": "UABook"
+    },
+    {
+      "title": "В товаристві джмеля",
+      "url": "https://uabook.com.ua/book/v-tovarystvi-dzhmelya/",
+      "source": "UABook"
+    },
+    {
+      "title": "Блудний син (Американський варіант)",
+      "url": "https://uabook.com.ua/book/bludnyj-syn-amerykanskyj-variant/",
+      "source": "UABook"
+    },
+    {
+      "title": "Без тебе світ — це тьмавий морок",
+      "url": "https://uabook.com.ua/book/bez-tebe-svit-cze-tmavyj-morok/",
+      "source": "UABook"
+    },
+    {
+      "title": "Сива стомлена сутінь снігів",
+      "url": "https://poems.com.ua/poems/syva-stomlena-sutin-snihiv/",
+      "source": "Poems.com.ua"
+    },
+    {
+      "title": "Станси",
+      "url": "https://poems.com.ua/poems/stansy/",
+      "source": "Poems.com.ua"
+    },
+    {
+      "title": "Триптих",
+      "url": "https://poems.com.ua/poems/tryptykh/",
+      "source": "Poems.com.ua"
+    },
+    {
+      "title": "Сидів і довго думав над собою",
+      "url": "https://poems.com.ua/poems/sydiv-i-dovho-dumav-nad-soboiu/",
+      "source": "Poems.com.ua"
+    },
+    {
+      "title": "Стояла баба, руки склала",
+      "url": "https://poems.com.ua/poems/stoiala-baba-ruky-sklala/",
+      "source": "Poems.com.ua"
+    },
+    {
+      "title": "У білім сні, у білім сні зимовім",
+      "url": "https://poems.com.ua/poems/u-bilim-sni-u-bilim-sni-zymovim/",
+      "source": "Poems.com.ua"
+    },
+    {
+      "title": "Синє",
+      "url": "https://poems.com.ua/poems/synie/",
+      "source": "Poems.com.ua"
+    },
+    {
+      "title": "Стояла в травах ніч, а трави пахли літом",
+      "url": "https://poems.com.ua/poems/stoiala-v-travakh-nich-a-travy-pakhly-litom/",
+      "source": "Poems.com.ua"
+    },
+    {
+      "title": "У ластівки — ластовенятко…",
+      "url": "https://poems.com.ua/poems/u-lastivky-lastoveniatko/",
+      "source": "Poems.com.ua"
+    },
+    {
+      "title": "Синичко, синичко",
+      "url": "https://poems.com.ua/poems/synychko-synychko/",
+      "source": "Poems.com.ua"
+    },
+    {
+      "title": "Стоять сухі кукурудзи",
+      "url": "https://poems.com.ua/poems/stoiat-sukhi-kukurudzy/",
+      "source": "Poems.com.ua"
+    },
+    {
+      "title": "У лісі вже нічого не цвіте",
+      "url": "https://poems.com.ua/poems/u-lisi-vzhe-nichoho-ne-tsvite/",
+      "source": "Poems.com.ua"
+    },
+    {
+      "title": "Синій сон у небесному морі",
+      "url": "https://poems.com.ua/poems/synij-son-u-nebesnomu-mori/",
+      "source": "Poems.com.ua"
+    },
+    {
+      "title": "Так треба",
+      "url": "https://poems.com.ua/poems/tak-treba/",
+      "source": "Poems.com.ua"
+    },
+    {
+      "title": "У лісі темно",
+      "url": "https://poems.com.ua/poems/u-lisi-temno/",
+      "source": "Poems.com.ua"
+    },
+    {
+      "title": "Сікстинська мадонна",
+      "url": "https://poems.com.ua/poems/sikstynska-madonna/",
+      "source": "Poems.com.ua"
+    },
+    {
+      "title": "Так швидко відминули кавуни",
+      "url": "https://poems.com.ua/poems/tak-shvydko-vidmynuly-kavuny/",
+      "source": "Poems.com.ua"
+    }
+  ],
+  "essays": [
+    {
+      "title": "Чеська танцювальна платформа 2026: молода авдиторія та український слід",
+      "url": "https://korydor.in.ua/ua/bez-rubriki/cheska-tantsiuvalna-platforma-2026-moloda-avdytoriia-ta-ukrainskyj-slid.html",
+      "source": "Коридор"
+    },
+    {
+      "title": "Джерела тепла",
+      "url": "https://korydor.in.ua/ua/stories/17870.html",
+      "source": "Коридор"
+    },
+    {
+      "title": "Що видно через східний кордон: український сучасний танець на сцені Люблінського фестивалю танцювальних театрів",
+      "url": "https://korydor.in.ua/ua/bez-rubriki/shcho-vydno-cherez-skhidnyj-kordon-ukrainskyj-suchasnyj-tanets-na-stseni-liublinskoho-festyvaliu-tantsiuvalnykh-teatriv.html",
+      "source": "Коридор"
+    },
+    {
+      "title": "«Серце, що б’ється»: мовою мистецтва про квір-темпоральність",
+      "url": "https://korydor.in.ua/ua/bez-rubriki/sertse-shcho-b-ietsia-movoiu-mystetstva-pro-kvir-temporalnist.html",
+      "source": "Коридор"
+    },
+    {
+      "title": "Метью Макфедьєн: “Я просто намагаюся проживати кожен момент”",
+      "url": "https://korydor.in.ua/ua/bez-rubriki/17790.html",
+      "source": "Коридор"
+    },
+    {
+      "title": "Досвід інтеграції Східної Німеччини у Західну модель та можливі уроки для України",
+      "url": "https://korydor.in.ua/ua/bez-rubriki/dosvid-intehratsii-skhidnoi-nimechchyny-u-zakhidnu-model-ta-mozhlyvi-uroky-dlia-ukrainy.html",
+      "source": "Коридор"
+    },
+    {
+      "title": "Мовами змін. Дослідження як втручання",
+      "url": "https://korydor.in.ua/ua/bez-rubriki/movamy-zmin-doslidzhennia-iak-vtuchannia.html",
+      "source": "Коридор"
+    },
+    {
+      "title": "Поліна Піддубна: “Берлінський космополітизм стимулює бути продуктивною”",
+      "url": "https://korydor.in.ua/ua/bez-rubriki/polina-piddubna-berlinskyj-kosmopolityzm-stymuliuie-buty-produktyvnoiu.html",
+      "source": "Коридор"
+    },
+    {
+      "title": "Вітольд Мрозек: “Що там за дурниці в театрі з папою?”",
+      "url": "https://korydor.in.ua/ua/bez-rubriki/17733.html",
+      "source": "Коридор"
+    },
+    {
+      "title": "Все між нами – переклад",
+      "url": "https://korydor.in.ua/ua/bez-rubriki/17710.html",
+      "source": "Коридор"
+    },
+    {
+      "title": "Анастасія Гурська. Як читати сліди, роблячи їх видимими сьогодна: про художні практики, Спільку художників у Вінниці та творче об’єднання «Серпень»",
+      "url": "https://kontur.media/spilka/",
+      "source": "Kontur Media"
+    },
+    {
+      "title": "Настя Кулік. Дороги Агіци Бо-Гі: Імпульс. Форма. Символ",
+      "url": "https://kontur.media/agitsa/",
+      "source": "Kontur Media"
+    },
+    {
+      "title": "Аленка Зупанчич. Корпорація «Борг»: провина, кредит та алгоритмічне майбутнє",
+      "url": "https://kontur.media/debt/",
+      "source": "Kontur Media"
+    },
+    {
+      "title": "Дарина Коркач. Через ті самі двері: про мету вищої освіти у час війни і прагматизму",
+      "url": "https://kontur.media/korkach/",
+      "source": "Kontur Media"
+    },
+    {
+      "title": "Михайло Богачов. Повернення душі",
+      "url": "https://kontur.media/bohachov/",
+      "source": "Kontur Media"
+    },
+    {
+      "title": "Олександр Івашина. Університет: потьмяніння",
+      "url": "https://kontur.media/ivashyna/",
+      "source": "Kontur Media"
+    },
+    {
+      "title": "Володимир Шелухін. Як теорія зникла з університетської науки?",
+      "url": "https://kontur.media/shelukhin/",
+      "source": "Kontur Media"
+    },
+    {
+      "title": "Михайло Кольцов. Університет уявний та реальний",
+      "url": "https://kontur.media/koltsov/",
+      "source": "Kontur Media"
+    },
+    {
+      "title": "Вадим Олійников. Ціле як практики: про «Фотоальбом Донеччини»",
+      "url": "https://kontur.media/donetsk/",
+      "source": "Kontur Media"
+    },
+    {
+      "title": "Олександр Король. Міф про Нарциса",
+      "url": "https://kontur.media/narcissus/",
+      "source": "Kontur Media"
+    },
+    {
+      "title": "Yarn, Blemish та інші пригоди Олександра Юрченка",
+      "url": "https://amnesia.in.ua/yurchenko",
+      "source": "Амнезія"
+    },
+    {
+      "title": "Українські отаку нульових. Як розвивався вітчизняний аніме-фендом",
+      "url": "https://amnesia.in.ua/anime",
+      "source": "Амнезія"
+    },
+    {
+      "title": "Олег Мітасов: вуличний художник і міський божевільний",
+      "url": "https://amnesia.in.ua/mitasov",
+      "source": "Амнезія"
+    },
+    {
+      "title": "Чудеса на Поділлі. Як готувалися до Апокаліпсису сто років тому",
+      "url": "https://amnesia.in.ua/miracles",
+      "source": "Амнезія"
+    },
+    {
+      "title": "«Маклена Граса»: остання п'єса Миколи Куліша і Леся Курбаса",
+      "url": "https://amnesia.in.ua/maklena-grasa",
+      "source": "Амнезія"
+    },
+    {
+      "title": "Від «Дніпра» до «Лейпцига». Найкращі ресторани радянського Києва",
+      "url": "https://amnesia.in.ua/kyiv-restaurants",
+      "source": "Амнезія"
+    },
+    {
+      "title": "Криваві жертви і магічні війни. Чим жили українські сатаністи 90-х",
+      "url": "https://amnesia.in.ua/satanic-ukraine",
+      "source": "Амнезія"
+    },
+    {
+      "title": "10 геніїв українського книжкового дизайну",
+      "url": "https://amnesia.in.ua/book-covers",
+      "source": "Амнезія"
+    },
+    {
+      "title": "Художник і шпигун. Уривки з біографії Миколи Глущенка",
+      "url": "https://amnesia.in.ua/glushchenko",
+      "source": "Амнезія"
+    },
+    {
+      "title": "Герої інді-сцени 90-х на львівському фестивалі «Альтернатива»",
+      "url": "https://amnesia.in.ua/alternatyva-94-95",
+      "source": "Амнезія"
+    },
+    {
+      "title": "Як електрик з Кропивницького зібрав колекцію антикваріату на мільйони доларів",
+      "url": "https://amnesia.in.ua/ilyin",
+      "source": "Амнезія"
+    },
+    {
+      "title": "Письменник на курорті. Як Коцюбинський розважався в Італії",
+      "url": "https://amnesia.in.ua/kotsiubynsky-capri",
+      "source": "Амнезія"
+    },
+    {
+      "title": "Між політичною цензурою та лютим андеграундом. Харківські вистави Андрія Жолдака",
+      "url": "https://amnesia.in.ua/zholdak-kharkiv",
+      "source": "Амнезія"
+    },
+    {
+      "title": "«Молоко»: улюблений гонзо-вісник хіпстерів 00-х",
+      "url": "https://amnesia.in.ua/moloko",
+      "source": "Амнезія"
+    },
+    {
+      "title": "Коренепластика і гоблінкор. Лісове мистецтво радянських фантазерів",
+      "url": "https://amnesia.in.ua/koreneplastyka",
+      "source": "Амнезія"
+    },
+    {
+      "title": "Вперед, за скарбами Гетьмана! Як знімали найбожевільніший козаксплотейшен 90-х",
+      "url": "https://amnesia.in.ua/vpered-za-skarbamy",
+      "source": "Амнезія"
+    },
+    {
+      "title": "Мистецтво, що вийшло з-під контролю. Виставка «Погляд» (1987)",
+      "url": "https://amnesia.in.ua/pogliad-1987",
+      "source": "Амнезія"
+    },
+    {
+      "title": "«X3M»: екстремальна молодіжна журналістика",
+      "url": "https://amnesia.in.ua/x3m-extreme",
+      "source": "Амнезія"
+    },
+    {
+      "title": "Світлопис на згадку. З чого починалася українська фотографія",
+      "url": "https://amnesia.in.ua/early-photographers",
+      "source": "Амнезія"
+    },
+    {
+      "title": "«Едісон-2» — легендарна дискотека у Прип'яті",
+      "url": "https://amnesia.in.ua/pripyat-disco",
+      "source": "Амнезія"
+    },
+    {
+      "title": "Культ глека. Українська кераміка часів УРСР",
+      "url": "https://amnesia.in.ua/keramika-lksf-vasylkiv",
+      "source": "Амнезія"
+    },
+    {
+      "title": "Народний секс. Сороміцький фольклор XIX століття",
+      "url": "https://amnesia.in.ua/sorom",
+      "source": "Амнезія"
+    },
+    {
+      "title": "Кримінальна Україна. Топ-5 бандитських фільмів 90-х",
+      "url": "https://amnesia.in.ua/criminal-films-90s",
+      "source": "Амнезія"
+    },
+    {
+      "title": "Як навчити ведмедя грати на сопілці. Казковий світ Олекси Бахматюка",
+      "url": "https://amnesia.in.ua/oleksa-bahmatiuk",
+      "source": "Амнезія"
+    },
+    {
+      "title": "«Однокласник»: найдобріший підлітковий журнал 90-х",
+      "url": "https://amnesia.in.ua/odnoklasnyk",
+      "source": "Амнезія"
+    },
+    {
+      "title": "Роман Балаян про свої перші кроки в кіно",
+      "url": "https://amnesia.in.ua/roman-balayan",
+      "source": "Амнезія"
+    },
+    {
+      "title": "10 найважливіших альбомів української естради 70-х",
+      "url": "https://amnesia.in.ua/70s-via",
+      "source": "Амнезія"
+    },
+    {
+      "title": "Бурхлива юність українського кінематографу в журналі «Кіно»",
+      "url": "https://amnesia.in.ua/kino-magazine",
+      "source": "Амнезія"
+    },
+    {
+      "title": "Нонконформізм проти соцреалізму. Таємна академія Карла Звіринського",
+      "url": "https://amnesia.in.ua/zvirynskiy",
+      "source": "Амнезія"
+    },
+    {
+      "title": "Підпільна пошта України: пропаганда на марках",
+      "url": "https://amnesia.in.ua/underground-post",
+      "source": "Амнезія"
+    },
+    {
+      "title": "22. Історія життя і смерті Леся Лозовського (уривки з роману)",
+      "url": "https://amnesia.in.ua/lozovsky-22",
+      "source": "Амнезія"
+    },
+    {
+      "title": "Як перевезти 800 скульптур із Флориди в Брюховичі. Одіссея Михайла Дзиндри",
+      "url": "https://amnesia.in.ua/dzyndra",
+      "source": "Амнезія"
+    },
+    {
+      "title": "Ангели, арлекіни, авангард. Архівне інтерв'ю з Ігорем Диченком",
+      "url": "https://amnesia.in.ua/igor-dychenko",
+      "source": "Амнезія"
+    },
+    {
+      "title": "Як знімати кінець світу. Розповідає фотограф Валерій Мілосердов",
+      "url": "https://amnesia.in.ua/miloserdov",
+      "source": "Амнезія"
+    },
+    {
+      "title": "Батя українського хіп-хопу. Олександр Стьоганов про «ВУЗВ»",
+      "url": "https://amnesia.in.ua/vuzv",
+      "source": "Амнезія"
+    },
+    {
+      "title": "Від філармонії до VR. Історія легендарної комік-трупи «Маски»",
+      "url": "https://amnesia.in.ua/maski",
+      "source": "Амнезія"
+    },
+    {
+      "title": "Вічний неспокій. Харківська літературна тусовка 20-х очима Юрія Смолича",
+      "url": "https://amnesia.in.ua/kharkiv-writers-1920s",
+      "source": "Амнезія"
+    },
+    {
+      "title": "Сихів, М1, Каліфорнія. Історія Вови зі Львова",
+      "url": "https://amnesia.in.ua/vovazilvova",
+      "source": "Амнезія"
+    },
+    {
+      "title": "Кляті капіталісти! 77 карикатур «Перця» про міжнародну політику",
+      "url": "https://amnesia.in.ua/perets-cold-war",
+      "source": "Амнезія"
+    },
+    {
+      "title": "Параджанов і відро самогону. Розповідає Олександр Губарєв",
+      "url": "https://amnesia.in.ua/paradzhanov-gubarev",
+      "source": "Амнезія"
+    },
+    {
+      "title": "Гопник в законі. Одеський блатняк Леоніда Утьосова",
+      "url": "https://amnesia.in.ua/leonid-utyosov",
+      "source": "Амнезія"
+    },
+    {
+      "title": "Олексій Ковжун про концерти 80-х, телебачення 90-х і політику 00-х",
+      "url": "https://amnesia.in.ua/oleksiy-kovzhun",
+      "source": "Амнезія"
+    },
+    {
+      "title": "Хитрі малороси. Кіновсесвіт Штепселя і Тарапуньки",
+      "url": "https://amnesia.in.ua/shtepsel-and-tarapunka",
+      "source": "Амнезія"
+    },
+    {
+      "title": "Перший сатиричний журнал «Шершень»: несмішні жарти і розкішна графіка",
+      "url": "https://amnesia.in.ua/shershen-1906",
+      "source": "Амнезія"
+    },
+    {
+      "title": "Украдене Щастя. Злет та падіння Казантипу",
+      "url": "https://amnesia.in.ua/kazantip",
+      "source": "Амнезія"
+    },
+    {
+      "title": "Ірина Пап — найвідоміша жінка-фотограф УРСР",
+      "url": "https://amnesia.in.ua/iryna-pap",
+      "source": "Амнезія"
+    },
+    {
+      "title": "Вивихнуті всіх країн, єднайтесь! Історія львівського фестивалю «Вивих»",
+      "url": "https://amnesia.in.ua/vyvykh",
+      "source": "Амнезія"
+    },
+    {
+      "title": "Леся Українка і вередливі кобзарі. Як починався український звукозапис",
+      "url": "https://amnesia.in.ua/kobzar-phonograph",
+      "source": "Амнезія"
+    },
+    {
+      "title": "Дикуни і декаденти. Авангардні виставки в дореволюційній Україні",
+      "url": "https://amnesia.in.ua/avant-garde-ukraine",
+      "source": "Амнезія"
+    },
+    {
+      "title": "Львівська богема на світлинах Вілі Фургало",
+      "url": "https://amnesia.in.ua/furgalo",
+      "source": "Амнезія"
+    },
+    {
+      "title": "Музичні гастролі Тичини палаючою Україною",
+      "url": "https://amnesia.in.ua/tychyna-1920",
+      "source": "Амнезія"
+    },
+    {
+      "title": "Хворий геній Мирослав Ягода",
+      "url": "https://amnesia.in.ua/myroslav-yagoda",
+      "source": "Амнезія"
+    },
+    {
+      "title": "Химерні і суворі дитячі ілюстрації 90-х",
+      "url": "https://amnesia.in.ua/illustrations-90s",
+      "source": "Амнезія"
+    },
+    {
+      "title": "Чорна кузня Слобожанщини. Як починався український блек метал",
+      "url": "https://amnesia.in.ua/ukrainian-black",
+      "source": "Амнезія"
+    },
+    {
+      "title": "Як хоронили Шевченка",
+      "url": "https://amnesia.in.ua/shevchenko-is-dead",
+      "source": "Амнезія"
+    },
+    {
+      "title": "Газета «Пан+Пані»: секс-просвітники з Тернополя",
+      "url": "https://amnesia.in.ua/panpani",
+      "source": "Амнезія"
+    },
+    {
+      "title": "100 знімків Миколи Козловського — зірки радянської фотожурналістики",
+      "url": "https://amnesia.in.ua/kozlovsky-photo",
+      "source": "Амнезія"
+    },
+    {
+      "title": "Олесь Бердник: хіппі-косміст з планети Прагея",
+      "url": "https://amnesia.in.ua/berdnyk",
+      "source": "Амнезія"
+    },
+    {
+      "title": "Прогулянка психоделічним лісом. 10 дитячих ілюстраторів, які нас сформували",
+      "url": "https://amnesia.in.ua/illustrations",
+      "source": "Амнезія"
+    },
+    {
+      "title": "«Слово», завдяки якому з'явилося Українське Відродження",
+      "url": "https://amnesia.in.ua/slovo",
+      "source": "Амнезія"
+    },
+    {
+      "title": "З чого починалась українська реклама",
+      "url": "https://amnesia.in.ua/reklama",
+      "source": "Амнезія"
+    },
+    {
+      "title": "Як український андеграунд захоплював Польщу. Історія лейблу «Koka»",
+      "url": "https://amnesia.in.ua/koka-records",
+      "source": "Амнезія"
+    },
+    {
+      "title": "Бонді Весоловський і «Ябцьо-джаз»: львівські поп-зірки 1930-х",
+      "url": "https://amnesia.in.ua/bondi-jazz",
+      "source": "Амнезія"
+    },
+    {
+      "title": "Театр «Арабески»: перформанси в музеях і вистави у в'язницях",
+      "url": "https://amnesia.in.ua/arabesky",
+      "source": "Амнезія"
+    },
+    {
+      "title": "Трох Трах Тарарах! Як спалахнув і згорів Микола Трох",
+      "url": "https://amnesia.in.ua/troh",
+      "source": "Амнезія"
+    },
+    {
+      "title": "Найкращі і найгірші документалки «Київнаукфільму»",
+      "url": "https://amnesia.in.ua/kyivnaukfilm",
+      "source": "Амнезія"
+    },
+    {
+      "title": "Як знімали перший український еротичний серіал",
+      "url": "https://amnesia.in.ua/love-island",
+      "source": "Амнезія"
+    },
+    {
+      "title": "Sonic Youth в радянському Києві. Легендарний концерт на Відрадному",
+      "url": "https://amnesia.in.ua/sonic-youth-kyiv",
+      "source": "Амнезія"
+    },
+    {
+      "title": "Фантастика в часи індустріалізації: 6 найдивніших романів",
+      "url": "https://amnesia.in.ua/amazing-stories",
+      "source": "Амнезія"
+    },
+    {
+      "title": "Віталій Бардецький про вусатий фанк 70-х і шоубіз 90-х",
+      "url": "https://amnesia.in.ua/bard",
+      "source": "Амнезія"
+    },
+    {
+      "title": "Олексій «Макет» Дегтяр про історію Ivanov Down і новий альбом",
+      "url": "https://amnesia.in.ua/ivanov-down",
+      "source": "Амнезія"
+    },
+    {
+      "title": "Таємні життя Віктора Петрова",
+      "url": "https://amnesia.in.ua/petrov",
+      "source": "Амнезія"
+    },
+    {
+      "title": "Діафільми українських художників",
+      "url": "https://amnesia.in.ua/diafilm",
+      "source": "Амнезія"
+    },
+    {
+      "title": "Янгол у підпіллі. Інтерв'ю з Ігорем Цимбровським",
+      "url": "https://amnesia.in.ua/tsymbrovsky",
+      "source": "Амнезія"
+    },
+    {
+      "title": "Виготовлення фріпульї своїми руками. Таємне знання Федора Тетянича",
+      "url": "https://amnesia.in.ua/fripulia",
+      "source": "Амнезія"
+    },
+    {
+      "title": "Як фантастика з кіностудії Довженка стала американським b-movie",
+      "url": "https://amnesia.in.ua/sky-calling",
+      "source": "Амнезія"
+    },
+    {
+      "title": "З чого починалась українська анімація",
+      "url": "https://amnesia.in.ua/animation",
+      "source": "Амнезія"
+    }
+  ],
+  "stories": [
+    {
+      "title": "Оксана Проценко. «(Не) їхня війна»",
+      "url": "https://litgazeta.com.ua/prose/oksana-protsenko-ne-ikhnia-vijna/",
+      "source": "Українська літературна газета"
+    },
+    {
+      "title": "Валерій М’ятович. «Поет і нечупара»",
+      "url": "https://litgazeta.com.ua/prose/valerij-m-iatovych-poet-i-nechupara/",
+      "source": "Українська літературна газета"
+    },
+    {
+      "title": "Галина Литовченко. «Обіцянка»",
+      "url": "https://litgazeta.com.ua/prose/halyna-lytovchenko-obitsianka/",
+      "source": "Українська літературна газета"
+    },
+    {
+      "title": "Віктор Палинський. «Куля-некуля»",
+      "url": "https://litgazeta.com.ua/prose/viktor-palynskyj-kulia-nekulia/",
+      "source": "Українська літературна газета"
+    },
+    {
+      "title": "Володимир Яворський-Волдмур. «Світ живий і світ мертвий»",
+      "url": "https://litgazeta.com.ua/prose/volodymyr-iavorskyj-voldmur-svit-zhyvyj-i-svit-mertvyj/",
+      "source": "Українська літературна газета"
+    },
+    {
+      "title": "Сергій Полулях. «Собаче життя»",
+      "url": "https://litgazeta.com.ua/prose/serhij-poluliakh-sobache-zhyttia/",
+      "source": "Українська літературна газета"
+    },
+    {
+      "title": "Ілзе Верхаге (Лаце), Латвія. «Післяобідня дрімота мультиінструменталіста»",
+      "url": "https://litgazeta.com.ua/prose/ilze-verkhahe-latse-latviia-pisliaobidnia-drimota-multyinstrumentalista/",
+      "source": "Українська літературна газета"
+    },
+    {
+      "title": "Юля Полісянка. «Герої не вмирають…»",
+      "url": "https://litgazeta.com.ua/prose/iulia-polisianka-heroi-ne-vmyraiut/",
+      "source": "Українська літературна газета"
+    },
+    {
+      "title": "Юрій Щербак. «Презнаменита й прежалісна трагедія новітніх українських Ромео і Джульєтти»",
+      "url": "https://litgazeta.com.ua/prose/iurij-shcherbak-preznamenyta-j-prezhalisna-trahediia-novitnikh-ukrainskykh-romeo-i-dzhulietty/",
+      "source": "Українська літературна газета"
+    },
+    {
+      "title": "Борис Артемов. «Діалог на роздоріжжі»",
+      "url": "https://litgazeta.com.ua/prose/borys-artemov-dialoh-na-rozdorizhzhi/",
+      "source": "Українська літературна газета"
+    },
+    {
+      "title": "Студент",
+      "url": "https://uabook.com.ua/book/student/",
+      "source": "UABook"
+    },
+    {
+      "title": "На пристані",
+      "url": "https://uabook.com.ua/book/na-prystani/",
+      "source": "UABook"
+    },
+    {
+      "title": "Момент",
+      "url": "https://uabook.com.ua/book/moment/",
+      "source": "UABook"
+    },
+    {
+      "title": "Зіна",
+      "url": "https://uabook.com.ua/book/zina/",
+      "source": "UABook"
+    },
+    {
+      "title": "Закон",
+      "url": "https://uabook.com.ua/book/zakon/",
+      "source": "UABook"
+    },
+    {
+      "title": "Менади",
+      "url": "https://uabook.com.ua/book/menady/",
+      "source": "UABook"
+    },
+    {
+      "title": "Голод",
+      "url": "https://uabook.com.ua/book/golod/",
+      "source": "UABook"
+    },
+    {
+      "title": "Модри Камень",
+      "url": "https://uabook.com.ua/book/modry-kamen/",
+      "source": "UABook"
+    },
+    {
+      "title": "Вождь червоношкірих",
+      "url": "https://uabook.com.ua/book/vozhd-chervonoshkiryh/",
+      "source": "UABook"
+    },
+    {
+      "title": "Павутинка",
+      "url": "https://uabook.com.ua/book/pavutynka/",
+      "source": "UABook"
+    },
+    {
+      "title": "Сіроманець",
+      "url": "https://poems.com.ua/poems/siromanets/",
+      "source": "Poems.com.ua"
+    },
+    {
+      "title": "Скриня",
+      "url": "https://poems.com.ua/poems/skrynia/",
+      "source": "Poems.com.ua"
+    },
+    {
+      "title": "У глибині дощів",
+      "url": "https://poems.com.ua/poems/u-hlybyni-doshchiv/",
+      "source": "Poems.com.ua"
+    },
+    {
+      "title": "Северин Наливайко (уривок)",
+      "url": "https://poems.com.ua/poems/severyn-nalyvajko-uryvok/",
+      "source": "Poems.com.ua"
+    },
+    {
+      "title": "Посівальником через усе життя",
+      "url": "https://poems.com.ua/poems/posivalnykom-cherez-use-zhyttia/",
+      "source": "Poems.com.ua"
+    },
+    {
+      "title": "Женя",
+      "url": "https://poems.com.ua/poems/zhenia/",
+      "source": "Poems.com.ua"
+    },
+    {
+      "title": "Низенько зав’язана",
+      "url": "https://poems.com.ua/poems/nyzenko-zav-iazana/",
+      "source": "Poems.com.ua"
+    },
+    {
+      "title": "Манюня",
+      "url": "https://poems.com.ua/poems/maniunia/",
+      "source": "Poems.com.ua"
+    },
+    {
+      "title": "На добраніч",
+      "url": "https://poems.com.ua/poems/na-dobranich-3/",
+      "source": "Poems.com.ua"
+    },
+    {
+      "title": "Не дивись мені в спину",
+      "url": "https://poems.com.ua/poems/ne-dyvys-meni-v-spynu/",
+      "source": "Poems.com.ua"
+    },
+    {
+      "title": "Первінка",
+      "url": "https://poems.com.ua/poems/pervinka/",
+      "source": "Poems.com.ua"
+    },
+    {
+      "title": "Пересадка",
+      "url": "https://poems.com.ua/poems/peresadka/",
+      "source": "Poems.com.ua"
+    },
+    {
+      "title": "Кінь на вечірній зорі",
+      "url": "https://poems.com.ua/poems/kin-na-vechirnij-zori/",
+      "source": "Poems.com.ua"
+    },
+    {
+      "title": "Козак Петро Мамарига",
+      "url": "https://poems.com.ua/poems/kozak-petro-mamaryha/",
+      "source": "Poems.com.ua"
+    },
+    {
+      "title": "Літній вечір",
+      "url": "https://poems.com.ua/poems/litnij-vechir/",
+      "source": "Poems.com.ua"
+    },
+    {
+      "title": "Літньої ночі",
+      "url": "https://poems.com.ua/poems/litnoi-nochi/",
+      "source": "Poems.com.ua"
+    },
+    {
+      "title": "Літо на Десні",
+      "url": "https://poems.com.ua/poems/lito-na-desni/",
+      "source": "Poems.com.ua"
+    }
+  ]
+}

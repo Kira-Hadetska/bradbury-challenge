@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Виклик Бредбері</title>
+
+    <link rel="stylesheet" href="./css/styles.css">
+    <script src="./js/app.js" defer></script>
+</head>
+<body>
+    <header>
+        <h1>Виклик Бредбері</h1>
+        <p>Вірш, есей та короткий твір щодня</p>
+    </header>
+    
+    <main>
+        <h2 id="current-date">Завантаження дати...</h2>
+        <div class="wrapper">
+            <article class="card" data-category="poems">
+                <img src="./assets/img/poem.png" alt="">
+                <h3>Вірш</h3>
+                <a class="card-link" href="#" target="_blank" rel="noopener noreferrer">
+                    Завантаження...
+                </a>
+                <div class="card-actions">
+                    <button class="read" type="button">Прочитано</button>
+                    <button class="change" type="button">Замінити</button>
+                </div>               
+            </article>
+
+            <article class="card" data-category="essays">
+                <img src="./assets/img/essay.png" alt="">
+                <h3>Есей</h3>
+                <a class="card-link" href="#" target="_blank" rel="noopener noreferrer">
+                    Завантаження...
+                </a>
+                <div class="card-actions">
+                    <button class="read" type="button">Прочитано</button>
+                    <button class="change" type="button">Замінити</button>
+                </div>
+            </article>
+
+            <article class="card" data-category="stories">
+                <img src="./assets/img/story.png" alt="">
+                <h3>Короткий твір</h3>
+                <a class="card-link" href="#" target="_blank" rel="noopener noreferrer">
+                    Завантаження...
+                </a>
+                <div class="card-actions">
+                    <button class="read" type="button">Прочитано</button>
+                    <button class="change" type="button">Замінити</button>
+                </div>
+            </article>
+
+                
+        </div>
+    </main>
+
+    <footer>
+        <a target="_blank" rel="noopener noreferrer" href="https://bradburychallenge.org/bradbury-challenge/">
+            Що таке виклик Бредбері?
+        </a>
+    </footer>
+</body>
+</html>

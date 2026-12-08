@@ -1,0 +1,84 @@
+name: Update and Deploy
+
+on:
+  # запуск при пуші в main
+  push:
+    branches: ['main']
+  # запуск за розкладом о 04:00 за UTC
+  schedule:
+    - cron: '0 4 * * *'
+  # кнопка ручного запуску у вкладці Actions на GitHub
+  workflow_dispatch:
+
+# дозволи для коміту в репозиторій і публікації на Pages
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+# щоб два деплої не запускалися одночасно й не заважали один одному
+concurrency:
+  group: 'pages'
+  cancel-in-progress: false
+
+jobs:
+  # оновлення бази текстів
+  update:
+    if: github.event_name != 'push'
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Завантаження репозиторію
+        uses: actions/checkout@v4
+
+      - name: Встановлення Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+
+      - name: Встановлення залежностей
+        run: npm ci
+
+      - name: Оновлення бази текстів
+        run: npm run update
+
+      - name: Коміт оновленої бази
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/library.json
+          # комітимо й пушимо тільки якщо файл реально змінився
+          if ! git diff --staged --quiet; then
+            git commit -m "chore: update library.json"
+            git push
+          fi
+
+  # публікація сайту на GitHub Pages
+  deploy:
+    needs: update
+    # після успішного update або коли update пропущено
+    if: always() && (needs.update.result == 'success' || needs.update.result == 'skipped')
+    runs-on: ubuntu-latest
+
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+
+    steps:
+      - name: Завантаження свіжого стану гілки main
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Налаштування GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Пакування файлів сайту
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: '.'
+
+      - name: Публікація на GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
