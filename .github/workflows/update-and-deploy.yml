@@ -1,13 +1,13 @@
 name: Update and Deploy
 
 on:
-  # запуск при пуші в main
+  # запуск при пуші в гілку main
   push:
     branches: ['main']
-  # запуск за розкладом о 04:00 за UTC
+  # запуск за розкладом: щодня о 04:00 за UTC
   schedule:
     - cron: '0 4 * * *'
-  # кнопка ручного запуску у вкладці Actions на GitHub
+  # кнопка ручного запуску в Actions
   workflow_dispatch:
 
 # дозволи для коміту в репозиторій і публікації на Pages
@@ -22,19 +22,19 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  # оновлення бази текстів
+  # оновлення бази текстів 
   update:
     if: github.event_name != 'push'
     runs-on: ubuntu-latest
 
     steps:
       - name: Завантаження репозиторію
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Встановлення Node.js
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v6
         with:
-          node-version: '22'
+          node-version: '24'
           cache: 'npm'
 
       - name: Встановлення залежностей
@@ -54,11 +54,30 @@ jobs:
             git push
           fi
 
-  # публікація сайту на GitHub Pages
-  deploy:
+  # пакування статичного сайту в архів для GitHub Pages
+  build:
     needs: update
-    # після успішного update або коли update пропущено
+    # запускається після успішного update або коли update пропущено
     if: always() && (needs.update.result == 'success' || needs.update.result == 'skipped')
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Завантаження свіжого стану гілки main
+        uses: actions/checkout@v7
+        with:
+          ref: main
+
+      - name: Налаштування GitHub Pages
+        uses: actions/configure-pages@v6
+
+      - name: Пакування файлів сайту
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: '.'
+
+  # публікація готового архіву на GitHub Pages (окремим job, щоб уникнути race condition)
+  deploy:
+    needs: build
     runs-on: ubuntu-latest
 
     environment:
@@ -66,19 +85,9 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
 
     steps:
-      - name: Завантаження свіжого стану гілки main
-        uses: actions/checkout@v4
-        with:
-          ref: main
-
-      - name: Налаштування GitHub Pages
-        uses: actions/configure-pages@v5
-
-      - name: Пакування файлів сайту
-        uses: actions/upload-pages-artifact@v3
-        with:
-          path: '.'
+      - name: Коротка пауза для синхронізації архіву
+        run: sleep 10
 
       - name: Публікація на GitHub Pages
         id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
